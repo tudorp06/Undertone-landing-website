@@ -1,0 +1,548 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta
+      name="description"
+      content="Undertone generates fast, tone-controlled replies for X and Reddit and learns to write in your voice."
+    />
+    <meta name="theme-color" content="#eef3fb" />
+    <meta name="undertone-api-base" content="http://localhost:8000" />
+    <title>Undertone — Read the room. Sound like you.</title>
+    <link rel="icon" href="assets/undertone-badge.png" />
+    <link rel="stylesheet" href="styles.css" />
+    <script src="app.js" defer></script>
+  </head>
+  <body>
+    <a class="skip-link" href="#main">Skip to content</a>
+
+    <header class="site-header" data-header>
+      <nav class="nav shell" aria-label="Main navigation">
+        <a class="brand" href="#top" aria-label="Undertone home">
+          <img src="assets/undertone-badge.png" alt="" />
+          <span>undertone</span>
+        </a>
+
+        <button
+          class="nav-toggle"
+          type="button"
+          aria-label="Open navigation"
+          aria-expanded="false"
+          data-nav-toggle
+        >
+          <span></span>
+          <span></span>
+        </button>
+
+        <div class="nav-links" data-nav-links>
+          <a href="#demo">Demo</a>
+          <a href="#features">Features</a>
+          <a href="#voice">Your voice</a>
+          <a href="#faq">FAQ</a>
+        </div>
+
+        <a class="button button--outline nav-cta" href="#waitlist">
+          Join waitlist
+        </a>
+      </nav>
+    </header>
+
+    <main id="main">
+      <section class="hero" id="top">
+        <div class="hero__wash" aria-hidden="true"></div>
+        <div class="shell hero__content">
+          <h1 class="hero__title reveal">
+            Read the room.<br />
+            <span>Reply like you.</span>
+          </h1>
+
+          <p class="hero__copy reveal">
+            Undertone reads the post, generates replies in the tone you choose,
+            and learns your writing style—so you can reply faster without
+            sounding automated.
+          </p>
+
+          <div class="hero__actions reveal">
+            <a class="button button--primary" href="#waitlist">Join waitlist</a>
+            <a class="button button--quiet" href="#demo">
+              Try the demo
+              <span aria-hidden="true">↓</span>
+            </a>
+          </div>
+
+          <div class="hero-stage reveal" data-tilt>
+            <div class="hero-stage__platform" aria-hidden="true">
+              <span><img src="assets/x-logo.png" alt="" /> X</span>
+              <span><img src="assets/reddit-logo.png" alt="" /> Reddit</span>
+            </div>
+
+            <article class="social-post hero-stage__post">
+              <header class="social-post__header">
+                <span class="avatar avatar--blue">TB</span>
+                <span>
+                  <strong>Tom Bilyeu <i class="verified-mark">✓</i></strong>
+                  <small>@TomBilyeu</small>
+                </span>
+                <img class="platform-mark" src="assets/x-logo.png" alt="X" />
+              </header>
+              <p>
+                If I sold my company today, I’d start my next multi-million
+                dollar business in 90 days using only AI.<br /><br />
+                Here’s how.
+              </p>
+              <div class="social-post__time">
+                5:03 PM · Jul 23, 2026 · <strong>60.1K</strong> Views
+              </div>
+              <div class="social-post__metrics" aria-label="Post engagement">
+                <span>15 replies</span>
+                <span>12 reposts</span>
+                <span>214 likes</span>
+                <span>628 bookmarks</span>
+              </div>
+            </article>
+
+            <article class="extension-preview hero-stage__extension">
+              <header class="extension-preview__header">
+                <span class="brand brand--small">
+                  <img src="assets/undertone-badge.png" alt="" />
+                  <span>undertone</span>
+                </span>
+                <span class="extension-preview__platform">
+                  <img src="assets/x-logo.png" alt="" />
+                  X post
+                </span>
+              </header>
+              <div class="extension-preview__body">
+                <div class="preview-read">
+                  <span>Post read</span>
+                  <strong>Bold, promotional</strong>
+                  <small>92% confidence</small>
+                </div>
+                <p class="preview-summary">
+                  The post uses a confident claim to create curiosity and
+                  position AI as a shortcut to building quickly.
+                </p>
+                <div class="preview-tones" aria-label="Available tones">
+                  <span class="is-active">Natural</span>
+                  <span>Analytical</span>
+                  <span>Funny</span>
+                </div>
+                <div class="preview-reply">
+                  <div>
+                    <span>Natural draft</span>
+                    <button type="button">Inject</button>
+                  </div>
+                  <p>
+                    The interesting part is whether the 90-day edge comes from
+                    AI or from already knowing exactly what to build.
+                  </p>
+                </div>
+              </div>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <section class="demo section" id="demo">
+        <div class="shell">
+          <div class="section-heading reveal">
+            <h2>Generate the reply you need.</h2>
+            <p>
+              Pick X or Reddit, choose a tone, and get three drafts you can use
+              immediately or edit first.
+            </p>
+          </div>
+
+          <div class="demo-shell reveal" data-demo>
+            <div class="demo-tabs" role="tablist" aria-label="Choose a platform">
+              <span class="demo-app-brand">
+                <img src="assets/undertone-badge.png" alt="" />
+                <strong>undertone</strong>
+              </span>
+              <span class="demo-app-divider" aria-hidden="true"></span>
+              <button
+                class="demo-tab is-active"
+                type="button"
+                role="tab"
+                aria-selected="true"
+                data-platform="x"
+              >
+                <img src="assets/x-logo.png" alt="" />
+                X
+              </button>
+              <button
+                class="demo-tab"
+                type="button"
+                role="tab"
+                aria-selected="false"
+                data-platform="reddit"
+              >
+                <img src="assets/reddit-logo.png" alt="" />
+                Reddit
+              </button>
+              <span class="demo-app-state">Post detected</span>
+            </div>
+
+            <div class="demo-grid">
+              <article class="demo-post" aria-live="polite">
+                <div class="demo-post__header">
+                  <span class="avatar" data-demo-avatar>UT</span>
+                  <span>
+                    <strong data-demo-author>United Transfer</strong>
+                    <small data-demo-handle>@UnitedTransfer · 8m</small>
+                  </span>
+                  <img
+                    class="platform-mark"
+                    src="assets/x-logo.png"
+                    alt="X"
+                    data-demo-platform-mark
+                  />
+                </div>
+                <h3 data-demo-title hidden></h3>
+                <p data-demo-post>
+                  Another midfielder linked. Another “here we go” loading.
+                  Manchester United’s transfer window is turning into a full
+                  series.
+                </p>
+                <div class="demo-post__meta" data-demo-meta>
+                  218 replies · 1.8K likes
+                </div>
+              </article>
+
+              <div class="demo-controls">
+                <div class="demo-read">
+                  <span>How it lands</span>
+                  <strong data-demo-read>Playful, but skeptical</strong>
+                  <p data-demo-summary>
+                    The post jokes about repetitive transfer reporting while
+                    showing real interest in what happens next.
+                  </p>
+                </div>
+
+                <div class="tone-picker" aria-label="Choose a reply tone">
+                  <button class="tone is-active" type="button" data-tone="natural">
+                    Natural
+                  </button>
+                  <button class="tone" type="button" data-tone="analytical">
+                    Analytical
+                  </button>
+                  <button class="tone" type="button" data-tone="supportive">
+                    Supportive
+                  </button>
+                  <button class="tone" type="button" data-tone="creative">
+                    Creative
+                  </button>
+                  <button class="tone" type="button" data-tone="funny">
+                    Funny
+                  </button>
+                </div>
+
+                <button class="button button--primary demo-generate" type="button">
+                  Generate replies
+                </button>
+              </div>
+            </div>
+
+            <div class="demo-results" aria-live="polite">
+              <div class="demo-results__heading">
+                <strong>Ways in</strong>
+                <span>Three drafts in your selected tone</span>
+              </div>
+              <ol class="reply-list" data-demo-replies>
+                <li>
+                  <span>01</span>
+                  <p>
+                    At this point the transfer window needs its own season
+                    finale.
+                  </p>
+                  <button type="button">Inject</button>
+                </li>
+                <li>
+                  <span>02</span>
+                  <p>
+                    The volume of links says plenty. The actual midfield plan
+                    still says very little.
+                  </p>
+                  <button type="button">Inject</button>
+                </li>
+                <li>
+                  <span>03</span>
+                  <p>
+                    I’ll believe the next midfielder when the shirt photo
+                    drops.
+                  </p>
+                  <button type="button">Inject</button>
+                </li>
+              </ol>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section class="features section" id="features">
+        <div class="shell">
+          <div class="section-heading section-heading--center reveal">
+            <h2>From post to reply in seconds.</h2>
+            <p>
+              Open a post, choose how you want to sound, and let Undertone
+              prepare replies you can inject directly.
+            </p>
+          </div>
+
+          <div class="feature-stack">
+            <article class="feature-card feature-card--blue">
+              <div class="feature-card__copy">
+                <h3>Open any post.</h3>
+                <p>
+                  On an individual X or Reddit post, Undertone collects the
+                  text and relevant page context automatically.
+                </p>
+              </div>
+              <div class="feature-card__visual analysis-visual">
+                <div class="analysis-visual__headline">
+                  <span>Tone detected</span>
+                  <strong>Optimistic</strong>
+                </div>
+                <p>
+                  The post celebrates progress, but makes it clear that the
+                  work is not finished yet.
+                </p>
+                <div class="analysis-visual__signals">
+                  <div>
+                    <span>Overall</span>
+                    <strong>Positive</strong>
+                  </div>
+                  <div>
+                    <span>Nuance</span>
+                    <strong>Cautious</strong>
+                  </div>
+                  <div>
+                    <span>Confidence</span>
+                    <strong>84%</strong>
+                  </div>
+                </div>
+              </div>
+            </article>
+
+            <article class="feature-card feature-card--light">
+              <div class="feature-card__copy">
+                <h3>Pick a tone.</h3>
+                <p>
+                  Choose Natural, Analytical, Supportive, Creative, or Funny.
+                  Undertone generates three distinct options at that tone. You
+                  can also give it a phrase or point you want to keep.
+                </p>
+              </div>
+              <div class="feature-card__visual angle-visual">
+                <button class="is-active" type="button">Natural</button>
+                <button type="button">Analytical</button>
+                <button type="button">Supportive</button>
+                <button type="button">Creative</button>
+                <button type="button">Funny</button>
+              </div>
+            </article>
+
+            <article class="feature-card feature-card--navy">
+              <div class="feature-card__copy">
+                <h3>Train it on your writing.</h3>
+                <p>
+                  Save a few real post-and-reply examples. Undertone uses your
+                  phrasing, interests, and humor instead of generic AI copy.
+                </p>
+              </div>
+              <div class="feature-card__visual voice-visual">
+                <div class="voice-visual__source">
+                  <div class="voice-post__header">
+                    <span class="voice-post__avatar">KM</span>
+                    <span class="voice-post__identity">
+                      <strong>Kai Mercer</strong>
+                      <small>@kaimerce · 3m</small>
+                    </span>
+                    <img src="assets/x-logo.png" alt="X" />
+                  </div>
+                  <div>
+                    <span>Original post</span>
+                    <small>AI · Music</small>
+                  </div>
+                  <p>Someone made an AI version of Drake’s “God’s Plan.”</p>
+                  <div class="voice-post__meta">
+                    <span>18 replies</span>
+                    <span>146 likes</span>
+                  </div>
+                </div>
+                <div class="voice-visual__path" aria-hidden="true">
+                  <span></span>
+                  <span class="voice-visual__app-mark">
+                    <img src="assets/undertone-badge.png" alt="" />
+                  </span>
+                  <span></span>
+                </div>
+                <div class="voice-visual__match">
+                  <div>
+                    <span>Matched to your voice</span>
+                    <small>2 similar replies</small>
+                  </div>
+                  <strong>nahhh this is too much bruh, now we got Drake singing about Claude</strong>
+                </div>
+              </div>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <section class="voice section" id="voice">
+        <div class="shell voice-grid">
+          <div class="voice-copy reveal">
+            <h2>
+              <span class="headline-x">
+                <img src="assets/x-logo.png" alt="X" />
+              </span>
+              has enough slop.
+              <br />
+              Reply like yourself.
+            </h2>
+            <p>
+              Paste a few post and reply pairs you actually wrote. Undertone
+              learns your phrasing, humor, and point of view.
+            </p>
+          </div>
+
+          <article class="voice-form reveal">
+            <header>
+              <span>
+                <strong>Teach Undertone your voice</strong>
+                <small>2 examples saved</small>
+              </span>
+              <img src="assets/undertone-badge.png" alt="" />
+            </header>
+            <label>
+              <span>Post</span>
+              <textarea readonly>Someone made an AI version of Drake’s “God’s Plan.”</textarea>
+            </label>
+            <label>
+              <span>Your reply</span>
+              <textarea readonly>nahhh this is too much bruh, now we got Drake singing about Claude</textarea>
+            </label>
+            <button class="button button--primary" type="button" data-voice-button>
+              Add voice example
+            </button>
+            <p data-voice-message>Paste a few. Undertone learns the pattern.</p>
+          </article>
+        </div>
+      </section>
+
+      <section class="platforms section">
+        <div class="shell">
+          <div class="section-heading reveal">
+            <h2>Built for X and Reddit.</h2>
+          </div>
+
+          <div class="platform-grid">
+            <article class="platform-card reveal">
+              <div class="platform-card__top">
+                <span class="platform-card__icon">
+                  <img src="assets/x-logo.png" alt="X" />
+                </span>
+              </div>
+              <h3>Generate X replies in seconds.</h3>
+              <p>
+                Choose a tone, generate three drafts, and inject your favorite
+                directly into the X reply composer.
+              </p>
+            </article>
+            <article class="platform-card platform-card--reddit reveal">
+              <div class="platform-card__top">
+                <span class="platform-card__icon">
+                  <img src="assets/reddit-logo.png" alt="Reddit" />
+                </span>
+              </div>
+              <h3>Generate Reddit comments with context.</h3>
+              <p>
+                Undertone uses the post title, body, author, and subreddit to
+                generate comments that fit the discussion.
+              </p>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <section class="faq section" id="faq">
+        <div class="shell faq-grid">
+          <div class="section-heading reveal">
+            <h2>Frequently asked questions.</h2>
+          </div>
+
+          <div class="accordion reveal">
+            <details open>
+              <summary>Does Undertone post anything automatically?</summary>
+              <p>
+                No. It creates drafts for you to review, edit, and choose. You
+                remain responsible for what gets posted.
+              </p>
+            </details>
+            <details>
+              <summary>How does it learn my voice?</summary>
+              <p>
+                You can describe your style, choose your interests, and save a
+                few real post-and-reply examples. Undertone uses the closest
+                examples as guidance for future drafts.
+              </p>
+            </details>
+            <details>
+              <summary>Does it work on every page?</summary>
+              <p>
+                Undertone works on individual X and Reddit post pages, where it
+                can reliably read the context needed for useful replies.
+              </p>
+            </details>
+            <details>
+              <summary>Are my voice examples public?</summary>
+              <p>
+                No. Voice settings and saved examples stay in your browser and
+                are only used when you ask Undertone to generate replies.
+              </p>
+            </details>
+          </div>
+        </div>
+      </section>
+
+      <section class="final-cta section" id="waitlist">
+        <div class="shell">
+          <div class="final-cta__panel reveal">
+            <div class="waitlist-copy">
+              <img src="assets/undertone-badge.png" alt="" />
+              <h2>Get Undertone before launch.</h2>
+              <p>
+                Join the waitlist for early access, product updates, and the
+                first Chrome release.
+              </p>
+            </div>
+            <form class="waitlist-form" data-waitlist-form novalidate>
+              <label class="sr-only" for="waitlistEmail">Email address</label>
+              <div class="waitlist-field">
+                <input id="waitlistEmail" name="email" type="email" autocomplete="email" inputmode="email" placeholder="you@example.com" required />
+                <button class="button button--primary" type="submit">Join waitlist</button>
+              </div>
+              <input class="waitlist-honeypot" name="website" type="text" tabindex="-1" autocomplete="off" aria-hidden="true" />
+              <p class="waitlist-status" data-waitlist-status role="status">
+                Product updates only. Unsubscribe whenever you want.
+              </p>
+            </form>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <footer class="footer">
+      <div class="shell footer__inner">
+        <a class="brand brand--small" href="#top">
+          <img src="assets/undertone-badge.png" alt="" />
+          <span>undertone</span>
+        </a>
+        <p>Read the room. Sound like you.</p>
+        <span>© <span data-year></span> Undertone</span>
+      </div>
+    </footer>
+  </body>
+</html>
