@@ -1,0 +1,24 @@
+{
+  "name": "undertone-landing-website",
+  "version": "1.0.0",
+  "description": "Undertone landing page - AI-powered reply generation for X and Reddit",
+  "main": "app.js",
+  "scripts": {
+    "dev": "npx serve .",
+    "test": "echo \"No tests configured\" && exit 0"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/tudorp06/Undertone-landing-website.git"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "bugs": {
+    "url": "https://github.com/tudorp06/Undertone-landing-website/issues"
+  },
+  "homepage": "https://github.com/tudorp06/Undertone-landing-website#readme",
+  "dependencies": {
+    "@vercel/analytics": "^2.0.1"
+  }
+}
