@@ -8,9 +8,6 @@ const voiceButton = document.querySelector("[data-voice-button]");
 const voiceMessage = document.querySelector("[data-voice-message]");
 const waitlistForm = document.querySelector("[data-waitlist-form]");
 const waitlistStatus = document.querySelector("[data-waitlist-status]");
-const apiBase = document
-  .querySelector('meta[name="undertone-api-base"]')
-  ?.content.replace(/\/$/, "");
 
 const demoElements = {
   root: document.querySelector("[data-demo]"),
@@ -301,7 +298,6 @@ waitlistForm?.addEventListener("submit", async (event) => {
   const submitButton = waitlistForm.querySelector('button[type="submit"]');
   const formData = new FormData(waitlistForm);
   const email = String(formData.get("email") || "").trim();
-  const website = String(formData.get("website") || "").trim();
 
   if (!email || !waitlistForm.checkValidity()) {
     waitlistStatus.textContent = "Enter a valid email address.";
@@ -316,17 +312,15 @@ waitlistForm?.addEventListener("submit", async (event) => {
   waitlistStatus.dataset.state = "loading";
 
   try {
-    if (!apiBase) {
-      throw new Error("The waitlist is not connected yet.");
-    }
-    const response = await fetch(`${apiBase}/api/waitlist`, {
+    const response = await fetch(waitlistForm.action, {
       method: "POST",
-      headers: { "Content-Type": "application/json" },
-      body: JSON.stringify({ email, website })
+      headers: { Accept: "application/json" },
+      body: formData
     });
     const payload = await response.json().catch(() => ({}));
     if (!response.ok) {
-      throw new Error(payload.detail || "Could not join the waitlist.");
+      const fieldMessage = payload.errors?.[0]?.message;
+      throw new Error(fieldMessage || "Could not join the waitlist. Please try again.");
     }
 
     waitlistForm.reset();

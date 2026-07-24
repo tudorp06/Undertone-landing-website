@@ -8,7 +8,6 @@
       content="Undertone generates fast, tone-controlled replies for X and Reddit and learns to write in your voice."
     />
     <meta name="theme-color" content="#eef3fb" />
-    <meta name="undertone-api-base" content="http://localhost:8000" />
     <title>Undertone — Read the room. Sound like you.</title>
     <link rel="icon" href="assets/undertone-badge.png" />
     <link rel="stylesheet" href="styles.css" />
@@ -518,13 +517,20 @@
                 first Chrome release.
               </p>
             </div>
-            <form class="waitlist-form" data-waitlist-form novalidate>
+            <form
+              class="waitlist-form"
+              data-waitlist-form
+              action="https://formspree.io/f/xnjegeoj"
+              method="POST"
+              novalidate
+            >
               <label class="sr-only" for="waitlistEmail">Email address</label>
               <div class="waitlist-field">
                 <input id="waitlistEmail" name="email" type="email" autocomplete="email" inputmode="email" placeholder="you@example.com" required />
                 <button class="button button--primary" type="submit">Join waitlist</button>
               </div>
-              <input class="waitlist-honeypot" name="website" type="text" tabindex="-1" autocomplete="off" aria-hidden="true" />
+              <input type="hidden" name="_subject" value="New Undertone waitlist signup" />
+              <input class="waitlist-honeypot" name="_gotcha" type="text" tabindex="-1" autocomplete="off" aria-hidden="true" />
               <p class="waitlist-status" data-waitlist-status role="status">
                 Product updates only. Unsubscribe whenever you want.
               </p>
