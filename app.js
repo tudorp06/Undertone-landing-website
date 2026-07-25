@@ -28,43 +28,43 @@ const demoElements = {
 
 const demoData = {
   x: {
-    avatar: "UT",
-    author: "United Transfer",
-    handle: "@UnitedTransfer · 8m",
+    avatar: "DO",
+    author: "David Ornstein",
+    handle: "@David_Ornstein · 12m",
     mark: "assets/x-logo.png",
     markAlt: "X",
     title: "",
     post:
-      "Another midfielder linked. Another “here we go” loading. Manchester United’s transfer window is turning into a full series.",
-    meta: "218 replies · 1.8K likes",
-    read: "Playful, but skeptical",
+      "🚨 EXCL: Arsenal exploring move to sign Vinicius Junior from Real Madrid. #AFC interest early stage + clubs not yet in talks but idea approved at all levels. Much rests on contract process as no breakthrough yet & #RMFC do not want free exit\n@TheAthleticFC",
+    meta: "1.2K replies · 14K likes",
+    read: "Breaking, but heavily hedged",
     summary:
-      "The post jokes about repetitive transfer reporting while showing real interest in what happens next.",
+      "The post opens with an exclusive claim and then qualifies almost every part of it, so the interest is real while the deal is nowhere near done.",
     replies: {
       natural: [
-        "At this point the transfer window needs its own season finale.",
-        "The volume of links says plenty. The actual midfield plan still says very little.",
-        "I’ll believe the next midfielder when the shirt photo drops."
+        "ornstein doesn’t post smoke so something’s there. still can’t picture it actually happening",
+        "so we asked, madrid said pay up, and that’s the whole story. got it",
+        "“not yet in talks” is the part everyone is about to skip past"
       ],
       analytical: [
-        "The number of links makes the lack of a clear midfield profile feel even more obvious.",
-        "Interest is easy to report. The real question is how these targets fit the same plan.",
-        "This window feels active, but activity and squad building are not automatically the same thing."
+        "no release clause and madrid wanting a fee means this ends at the valuation, same as every one of these",
+        "the only realistic route is him letting the contract run down, and that’s years away from mattering",
+        "approved at all levels just means the board wouldn’t block it. that’s a long way from a bid"
       ],
       supportive: [
-        "At least the club finally seems serious about rebuilding the midfield.",
-        "If even one of these links becomes the right signing, the team looks much healthier.",
-        "The noise is exhausting, but the direction does feel more ambitious."
+        "being in the conversation for a player like this at all is mad compared to five years ago",
+        "no harm in asking. worst case madrid say no and we get on with it",
+        "would take it obviously, and I’m glad we’re at least aiming here now"
       ],
       creative: [
-        "Manchester United’s midfield shortlist has more recurring characters than a prestige drama.",
-        "Every refresh adds a midfielder and removes another hour from Fabrizio’s sleep.",
-        "The transfer window is writing episodes faster than the club can cast them."
+        "arsenal rang and madrid let it go to voicemail",
+        "this is the annual july story that eats three weeks of my life and ends in nothing",
+        "somewhere a scout wrote “he’s quite good” and it turned into an exclusive"
       ],
       funny: [
-        "Fabrizio is about to invoice United for overtime.",
-        "At this rate the midfield will need squad rotation before anyone signs.",
-        "The next “here we go” should come with opening credits."
+        "early stage means someone in recruitment googled his release clause",
+        "madrid don’t want a free exit. incredible reporting there",
+        "we can’t sign a left back but sure, vinicius"
       ]
     }
   },
@@ -83,29 +83,29 @@ const demoData = {
       "The shorter trial creates urgency, but customers may not have enough time to reach the product’s core value before being asked to pay.",
     replies: {
       natural: [
-        "I’d keep the urgency, but test 21 days before jumping all the way back to 30.",
-        "The activation lift sounds good, but the conversion drop suggests users still need more time to see the value.",
-        "Could you keep 14 days and extend it when someone reaches a meaningful activation event?"
+        "we ran the same test and landed on 21 days. boring answer but it held both numbers",
+        "did conversion actually drop or did it just move later? 14 days might be pushing people past whatever window you’re measuring",
+        "11% is a lot to give up. I’d go back to 30 and find the urgency somewhere else"
       ],
       analytical: [
-        "I’d compare conversion by activation milestone, not just trial length. The average may be hiding which users actually need more time.",
-        "Activation improving while paid conversion falls suggests the shorter window changes behavior without improving perceived value.",
-        "A 21-day trial or milestone-based extension would help isolate urgency from insufficient evaluation time."
+        "you’re comparing cohorts that had different amounts of time to buy. look at 60-day conversion from signup for both, not conversion inside the trial",
+        "activation up and paid down usually means people finish setup but never reach the thing they’d pay for. how far apart are those two events?",
+        "segment it before you decide. if the drop is concentrated in bigger accounts, that’s evaluation time, not pricing"
       ],
       supportive: [
-        "This is a useful result either way. You found a lever that changes behavior, and now you can tune it instead of guessing.",
-        "I wouldn’t call the test a failure. It exposed the gap between getting started and feeling ready to pay.",
-        "You have enough signal here for a clean follow-up test. Twenty-one days feels like a sensible next step."
+        "the result stings but this is a clean test. you found something that moves both numbers and now you can tune it",
+        "most teams never measure this properly so you’re already ahead. try 21 and run it again",
+        "worth saying you learned that getting started and being ready to pay aren’t the same moment. that’s useful"
       ],
       creative: [
-        "Fourteen days got people moving. It just did not give enough of them time to arrive.",
-        "The shorter trial fixed the starting gun, not the finish line.",
-        "Maybe the trial should end when users experience value, not when the calendar says so."
+        "sounds like they had time to set it up but not enough time to miss it once it was gone",
+        "tie the end of the trial to what they’ve actually done instead of the calendar. we stopped guessing when we did that",
+        "you built a speedrun and then wondered why nobody stayed for the credits"
       ],
       funny: [
-        "Your users speedran onboarding and still asked for overtime.",
-        "Fourteen days created urgency. Apparently it also created commitment issues.",
-        "The trial got shorter and the decision somehow got longer."
+        "congrats, you optimised the metric that doesn’t pay rent",
+        "14 days of urgency and 0 days of anyone opening the product",
+        "we tried 7 days once and learned what our support queue sounds like"
       ]
     }
   }
@@ -124,6 +124,30 @@ function closeNavigation() {
   document.body.classList.remove("nav-open");
 }
 
+// Renders hashtags and mentions as accent spans, the way the real platforms do.
+function renderPostBody(target, text) {
+  const nodes = [];
+
+  text.split("\n").forEach((line, index) => {
+    if (index > 0) {
+      nodes.push(document.createElement("br"));
+    }
+
+    for (const token of line.split(/(\s+)/)) {
+      if (/^[#@]\w/.test(token)) {
+        const entity = document.createElement("span");
+        entity.className = "post-entity";
+        entity.textContent = token;
+        nodes.push(entity);
+      } else if (token) {
+        nodes.push(document.createTextNode(token));
+      }
+    }
+  });
+
+  target.replaceChildren(...nodes);
+}
+
 function renderDemoPost() {
   const data = demoData[selectedPlatform];
   demoElements.avatar.textContent = data.avatar;
@@ -133,7 +157,7 @@ function renderDemoPost() {
   demoElements.mark.alt = data.markAlt;
   demoElements.title.textContent = data.title;
   demoElements.title.hidden = !data.title;
-  demoElements.post.textContent = data.post;
+  renderPostBody(demoElements.post, data.post);
   demoElements.meta.textContent = data.meta;
   demoElements.read.textContent = data.read;
   demoElements.summary.textContent = data.summary;
@@ -150,14 +174,18 @@ function renderReplies(animate = true) {
   window.setTimeout(
     () => {
       demoElements.replies.replaceChildren(
-        ...replies.map((reply, index) => {
+        ...replies.map((reply) => {
           const item = document.createElement("li");
 
-          const number = document.createElement("span");
-          number.textContent = String(index + 1).padStart(2, "0");
+          const draft = document.createElement("div");
+          draft.className = "reply-list__draft";
 
           const text = document.createElement("p");
           text.textContent = reply;
+
+          const length = document.createElement("span");
+          length.className = "reply-list__length";
+          length.textContent = `${reply.length} characters`;
 
           const button = document.createElement("button");
           button.type = "button";
@@ -171,7 +199,8 @@ function renderReplies(animate = true) {
             button.classList.add("is-used");
           });
 
-          item.append(number, text, button);
+          draft.append(text, length);
+          item.append(draft, button);
           return item;
         })
       );

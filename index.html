@@ -39,6 +39,7 @@
           <a href="#demo">Demo</a>
           <a href="#features">Features</a>
           <a href="#voice">Your voice</a>
+          <a href="#setup">Setup</a>
           <a href="#faq">FAQ</a>
         </div>
 
@@ -52,6 +53,18 @@
       <section class="hero" id="top">
         <div class="hero__wash" aria-hidden="true"></div>
         <div class="shell hero__content">
+          <p class="announcement reveal">
+            <span class="announcement__mark">
+              <img
+                src="assets/Google_Chrome_icon_(February_2022).svg.webp"
+                alt=""
+                width="20"
+                height="20"
+              />
+            </span>
+            <span class="announcement__label">Chrome extension</span>
+          </p>
+
           <h1 class="hero__title reveal">
             Read the room.<br />
             <span>Reply like you.</span>
@@ -72,74 +85,71 @@
           </div>
 
           <div class="hero-stage reveal" data-tilt>
-            <div class="hero-stage__platform" aria-hidden="true">
-              <span><img src="assets/x-logo.png" alt="" /> X</span>
-              <span><img src="assets/reddit-logo.png" alt="" /> Reddit</span>
-            </div>
-
-            <article class="social-post hero-stage__post">
-              <header class="social-post__header">
-                <span class="avatar avatar--blue">TB</span>
-                <span>
-                  <strong>Tom Bilyeu <i class="verified-mark">✓</i></strong>
-                  <small>@TomBilyeu</small>
-                </span>
-                <img class="platform-mark" src="assets/x-logo.png" alt="X" />
-              </header>
-              <p>
-                If I sold my company today, I’d start my next multi-million
-                dollar business in 90 days using only AI.<br /><br />
-                Here’s how.
-              </p>
-              <div class="social-post__time">
-                5:03 PM · Jul 23, 2026 · <strong>60.1K</strong> Views
-              </div>
-              <div class="social-post__metrics" aria-label="Post engagement">
-                <span>15 replies</span>
-                <span>12 reposts</span>
-                <span>214 likes</span>
-                <span>628 bookmarks</span>
-              </div>
-            </article>
-
-            <article class="extension-preview hero-stage__extension">
-              <header class="extension-preview__header">
-                <span class="brand brand--small">
-                  <img src="assets/undertone-badge.png" alt="" />
-                  <span>undertone</span>
-                </span>
-                <span class="extension-preview__platform">
-                  <img src="assets/x-logo.png" alt="" />
-                  X post
-                </span>
-              </header>
-              <div class="extension-preview__body">
-                <div class="preview-read">
-                  <span>Post read</span>
-                  <strong>Bold, promotional</strong>
-                  <small>92% confidence</small>
-                </div>
-                <p class="preview-summary">
-                  The post uses a confident claim to create curiosity and
-                  position AI as a shortcut to building quickly.
+            <div class="hero-stage__layout">
+              <article class="social-post hero-stage__post">
+                <header class="social-post__header">
+                  <span class="avatar avatar--blue">TB</span>
+                  <span>
+                    <strong>Tom Bilyeu <i class="verified-mark">✓</i></strong>
+                    <small>@TomBilyeu</small>
+                  </span>
+                  <img class="platform-mark" src="assets/x-logo.png" alt="X" />
+                </header>
+                <p>
+                  If I sold my company today, I’d start my next multi-million
+                  dollar business in 90 days using only AI.<br /><br />
+                  Here’s how.
                 </p>
-                <div class="preview-tones" aria-label="Available tones">
-                  <span class="is-active">Natural</span>
-                  <span>Analytical</span>
-                  <span>Funny</span>
+                <div class="social-post__time">
+                  5:03 PM · Jul 23, 2026 · <strong>60.1K</strong> Views
                 </div>
-                <div class="preview-reply">
-                  <div>
-                    <span>Natural draft</span>
-                    <button type="button">Inject</button>
+                <div class="social-post__metrics" aria-label="Post engagement">
+                  <span>15 replies</span>
+                  <span>12 reposts</span>
+                  <span>214 likes</span>
+                  <span>628 bookmarks</span>
+                </div>
+              </article>
+
+              <article class="extension-preview hero-stage__extension">
+                <header class="extension-preview__header">
+                  <span class="brand brand--small">
+                    <img src="assets/undertone-badge.png" alt="" />
+                    <span>undertone</span>
+                  </span>
+                  <span class="extension-preview__platform">
+                    <img src="assets/x-logo.png" alt="" />
+                    X post
+                  </span>
+                </header>
+                <div class="extension-preview__body">
+                  <div class="preview-read">
+                    <span>Post read</span>
+                    <strong>Bold, promotional</strong>
+                    <small>92% confidence</small>
                   </div>
-                  <p>
-                    The interesting part is whether the 90-day edge comes from
-                    AI or from already knowing exactly what to build.
+                  <p class="preview-summary">
+                    The post uses a confident claim to create curiosity and
+                    position AI as a shortcut to building quickly.
                   </p>
+                  <div class="preview-tones" aria-label="Available tones">
+                    <span class="is-active">Natural</span>
+                    <span>Analytical</span>
+                    <span>Funny</span>
+                  </div>
+                  <div class="preview-reply">
+                    <div>
+                      <span>Natural draft</span>
+                      <button type="button">Inject</button>
+                    </div>
+                    <p>
+                      you’d do it in 90 days because you’ve already done it
+                      once. the AI is a footnote
+                    </p>
+                  </div>
                 </div>
-              </div>
-            </article>
+              </article>
+            </div>
           </div>
         </div>
       </section>
@@ -187,10 +197,10 @@
             <div class="demo-grid">
               <article class="demo-post" aria-live="polite">
                 <div class="demo-post__header">
-                  <span class="avatar" data-demo-avatar>UT</span>
+                  <span class="avatar" data-demo-avatar>DO</span>
                   <span>
-                    <strong data-demo-author>United Transfer</strong>
-                    <small data-demo-handle>@UnitedTransfer · 8m</small>
+                    <strong data-demo-author>David Ornstein</strong>
+                    <small data-demo-handle>@David_Ornstein · 12m</small>
                   </span>
                   <img
                     class="platform-mark"
@@ -201,41 +211,49 @@
                 </div>
                 <h3 data-demo-title hidden></h3>
                 <p data-demo-post>
-                  Another midfielder linked. Another “here we go” loading.
-                  Manchester United’s transfer window is turning into a full
-                  series.
+                  🚨 EXCL: Arsenal exploring move to sign Vinicius Junior from
+                  Real Madrid. <span class="post-entity">#AFC</span> interest
+                  early stage + clubs not yet in talks but idea approved at all
+                  levels. Much rests on contract process as no breakthrough yet
+                  &amp; <span class="post-entity">#RMFC</span> do not want free
+                  exit<br />
+                  <span class="post-entity">@TheAthleticFC</span>
                 </p>
                 <div class="demo-post__meta" data-demo-meta>
-                  218 replies · 1.8K likes
+                  1.2K replies · 14K likes
                 </div>
               </article>
 
               <div class="demo-controls">
                 <div class="demo-read">
                   <span>How it lands</span>
-                  <strong data-demo-read>Playful, but skeptical</strong>
+                  <strong data-demo-read>Breaking, but heavily hedged</strong>
                   <p data-demo-summary>
-                    The post jokes about repetitive transfer reporting while
-                    showing real interest in what happens next.
+                    The post opens with an exclusive claim and then qualifies
+                    almost every part of it, so the interest is real while the
+                    deal is nowhere near done.
                   </p>
                 </div>
 
-                <div class="tone-picker" aria-label="Choose a reply tone">
-                  <button class="tone is-active" type="button" data-tone="natural">
-                    Natural
-                  </button>
-                  <button class="tone" type="button" data-tone="analytical">
-                    Analytical
-                  </button>
-                  <button class="tone" type="button" data-tone="supportive">
-                    Supportive
-                  </button>
-                  <button class="tone" type="button" data-tone="creative">
-                    Creative
-                  </button>
-                  <button class="tone" type="button" data-tone="funny">
-                    Funny
-                  </button>
+                <div class="tone-field">
+                  <span class="tone-field__label">Tone</span>
+                  <div class="tone-picker" aria-label="Choose a reply tone">
+                    <button class="tone is-active" type="button" data-tone="natural">
+                      Natural
+                    </button>
+                    <button class="tone" type="button" data-tone="analytical">
+                      Analytical
+                    </button>
+                    <button class="tone" type="button" data-tone="supportive">
+                      Supportive
+                    </button>
+                    <button class="tone" type="button" data-tone="creative">
+                      Creative
+                    </button>
+                    <button class="tone" type="button" data-tone="funny">
+                      Funny
+                    </button>
+                  </div>
                 </div>
 
                 <button class="button button--primary demo-generate" type="button">
@@ -251,27 +269,33 @@
               </div>
               <ol class="reply-list" data-demo-replies>
                 <li>
-                  <span>01</span>
-                  <p>
-                    At this point the transfer window needs its own season
-                    finale.
-                  </p>
+                  <div class="reply-list__draft">
+                    <p>
+                      ornstein doesn’t post smoke so something’s there. still
+                      can’t picture it actually happening
+                    </p>
+                    <span class="reply-list__length">91 characters</span>
+                  </div>
                   <button type="button">Inject</button>
                 </li>
                 <li>
-                  <span>02</span>
-                  <p>
-                    The volume of links says plenty. The actual midfield plan
-                    still says very little.
-                  </p>
+                  <div class="reply-list__draft">
+                    <p>
+                      so we asked, madrid said pay up, and that’s the whole
+                      story. got it
+                    </p>
+                    <span class="reply-list__length">67 characters</span>
+                  </div>
                   <button type="button">Inject</button>
                 </li>
                 <li>
-                  <span>03</span>
-                  <p>
-                    I’ll believe the next midfielder when the shirt photo
-                    drops.
-                  </p>
+                  <div class="reply-list__draft">
+                    <p>
+                      “not yet in talks” is the part everyone is about to skip
+                      past
+                    </p>
+                    <span class="reply-list__length">61 characters</span>
+                  </div>
                   <button type="button">Inject</button>
                 </li>
               </ol>
@@ -299,28 +323,23 @@
                   text and relevant page context automatically.
                 </p>
               </div>
-              <div class="feature-card__visual analysis-visual">
-                <div class="analysis-visual__headline">
-                  <span>Tone detected</span>
-                  <strong>Optimistic</strong>
-                </div>
-                <p>
-                  The post celebrates progress, but makes it clear that the
-                  work is not finished yet.
-                </p>
-                <div class="analysis-visual__signals">
-                  <div>
-                    <span>Overall</span>
-                    <strong>Positive</strong>
+              <div class="feature-card__visual analysis-panel" aria-hidden="true">
+                <div class="analysis-panel__top">
+                  <div class="analysis-panel__reading">
+                    <p class="analysis-kicker">How it lands</p>
+                    <p class="sentiment-read">Upbeat</p>
                   </div>
-                  <div>
-                    <span>Nuance</span>
-                    <strong>Cautious</strong>
-                  </div>
-                  <div>
-                    <span>Confidence</span>
+                  <div class="confidence-meter">
                     <strong>84%</strong>
+                    <span>confidence</span>
                   </div>
+                </div>
+                <p class="analysis-description">
+                  Celebrates progress while keeping the pressure on, making it
+                  clear the work is nowhere near finished.
+                </p>
+                <div class="confidence-track">
+                  <span style="width: 84%"></span>
                 </div>
               </div>
             </article>
@@ -432,6 +451,129 @@
         </div>
       </section>
 
+      <section class="setup section" id="setup">
+        <div class="shell">
+          <div class="section-heading setup__heading reveal">
+            <h2>Two ways to wire your voice.</h2>
+            <p>
+              Teach Undertone by hand in the extension, or connect X in your
+              dashboard and export your real replies as JSON.
+            </p>
+          </div>
+
+          <div class="setup-stage reveal">
+            <article class="setup-mode">
+              <div class="setup-mode__copy">
+                <h3>By hand, in the extension</h3>
+                <p>
+                  Open voice settings, drop in a couple of replies you actually
+                  wrote, and save. Nothing else to configure.
+                </p>
+              </div>
+
+              <div class="setup-mode__surface">
+                <div class="extension-preview setup-extension" aria-hidden="true">
+                  <header class="extension-preview__header">
+                    <span class="brand brand--small">
+                      <img src="assets/undertone-badge.png" alt="" />
+                      <span>undertone</span>
+                    </span>
+                    <span class="extension-preview__platform">Your voice</span>
+                  </header>
+
+                  <div class="extension-preview__body setup-extension__body">
+                    <div class="setup-extension__bar">
+                      <span>Voice examples</span>
+                      <strong>2 saved</strong>
+                    </div>
+
+                    <div class="setup-extension__field">
+                      <span>Post</span>
+                      <div>Someone made an AI version of Drake’s “God’s Plan.”</div>
+                    </div>
+
+                    <div class="setup-extension__field">
+                      <span>Your reply</span>
+                      <div>
+                        nahhh this is too much bruh, now we got Drake singing
+                        about Claude
+                      </div>
+                    </div>
+
+                    <div class="setup-extension__save">Add voice example</div>
+                    <p class="setup-extension__hint">
+                      Paste a few. Undertone learns the pattern.
+                    </p>
+                  </div>
+                </div>
+              </div>
+            </article>
+
+            <div class="setup-divider" aria-hidden="true">
+              <span>or</span>
+            </div>
+
+            <article class="setup-mode">
+              <div class="setup-mode__copy">
+                <h3>Automatically, after signup</h3>
+                <p>
+                  Connect X in your dashboard, pull your latest replies, export
+                  the JSON, and drop it into extension settings.
+                </p>
+              </div>
+
+              <div class="setup-mode__surface">
+                <div class="setup-dashboard" aria-hidden="true">
+                  <header class="setup-dashboard__bar">
+                    <span class="brand brand--small">
+                      <img src="assets/undertone-badge.png" alt="" />
+                      <span>undertone</span>
+                    </span>
+                    <span class="setup-dashboard__crumb">Dashboard · Voice</span>
+                  </header>
+
+                  <div class="setup-dashboard__account">
+                    <span class="avatar avatar--blue">KM</span>
+                    <span class="setup-dashboard__identity">
+                      <strong>@kaimerce</strong>
+                      <small>X connected · 5 latest replies</small>
+                    </span>
+                    <img src="assets/x-logo.png" alt="" />
+                  </div>
+
+                  <ul class="setup-dashboard__list">
+                    <li>
+                      <p>nahhh this is too much bruh, now we got Drake singing about Claude</p>
+                      <small>2d</small>
+                    </li>
+                    <li>
+                      <p>cool claim, where’s the eval though</p>
+                      <small>3d</small>
+                    </li>
+                    <li>
+                      <p>6k likes and I still don’t know what they actually built</p>
+                      <small>5d</small>
+                    </li>
+                    <li>
+                      <p>post the demo then, not the thread about the demo</p>
+                      <small>6d</small>
+                    </li>
+                    <li>
+                      <p>shipped it in a day then spent three hours on the tweet. every time</p>
+                      <small>1w</small>
+                    </li>
+                  </ul>
+
+                  <div class="setup-dashboard__export">
+                    <span class="setup-dashboard__cta">Export JSON</span>
+                  </div>
+                </div>
+              </div>
+            </article>
+          </div>
+        </div>
+      </section>
+
       <section class="platforms section">
         <div class="shell">
           <div class="section-heading reveal">
@@ -484,9 +626,9 @@
             <details>
               <summary>How does it learn my voice?</summary>
               <p>
-                You can describe your style, choose your interests, and save a
-                few real post-and-reply examples. Undertone uses the closest
-                examples as guidance for future drafts.
+                Paste post-and-reply examples in the extension, or — once
+                accounts ship — connect X in your dashboard, export your latest
+                replies as JSON, and import that into settings.
               </p>
             </details>
             <details>

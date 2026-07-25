@@ -31,3 +31,9 @@ Thumbs.db
 *.swp
 *.swo
 *~
+
+# Not part of the deployed site
+drafts/
+shots/
+PRODUCT.md
+*.tmp
