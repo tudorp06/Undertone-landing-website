@@ -1856,14 +1856,8 @@ summary:focus-visible {
   padding: 14px 18px;
   display: flex;
   align-items: center;
-  justify-content: space-between;
   gap: 12px;
   border-bottom: 1px solid var(--border);
-}
-
-.setup-dashboard__crumb {
-  color: var(--muted);
-  font-size: 12px;
 }
 
 .setup-dashboard__account {
