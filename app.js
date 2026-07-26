@@ -120,6 +120,7 @@ function setHeaderState() {
 
 function closeNavigation() {
   navToggle?.setAttribute("aria-expanded", "false");
+  navToggle?.setAttribute("aria-label", "Open navigation");
   navLinks?.classList.remove("is-open");
   document.body.classList.remove("nav-open");
 }
@@ -295,6 +296,10 @@ setHeaderState();
 navToggle?.addEventListener("click", () => {
   const willOpen = navToggle.getAttribute("aria-expanded") !== "true";
   navToggle.setAttribute("aria-expanded", String(willOpen));
+  navToggle.setAttribute(
+    "aria-label",
+    willOpen ? "Close navigation" : "Open navigation"
+  );
   navLinks.classList.toggle("is-open", willOpen);
   document.body.classList.toggle("nav-open", willOpen);
 });

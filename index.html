@@ -62,6 +62,7 @@
         >
           <span></span>
           <span></span>
+          <span></span>
         </button>
 
         <div class="nav-links" data-nav-links>
@@ -483,21 +484,16 @@
       <section class="setup section" id="setup">
         <div class="shell">
           <div class="section-heading setup__heading reveal">
-            <h2>Two ways to wire your voice.</h2>
-            <p>
-              Teach Undertone by hand in the extension, or connect X in your
-              dashboard and export your real replies as JSON.
-            </p>
+            <h2>Two ways to teach your voice.</h2>
+            <p>Add a few examples yourself, or import your latest replies from X.</p>
           </div>
 
           <div class="setup-stage reveal">
             <article class="setup-mode">
               <div class="setup-mode__copy">
-                <h3>By hand, in the extension</h3>
-                <p>
-                  Open voice settings, drop in a couple of replies you actually
-                  wrote, and save. Nothing else to configure.
-                </p>
+                <span class="setup-mode__number">01</span>
+                <h3>Add examples</h3>
+                <p>Paste replies you wrote directly into the extension.</p>
               </div>
 
               <div class="setup-mode__surface">
@@ -529,25 +525,16 @@
                     </div>
 
                     <div class="setup-extension__save">Add voice example</div>
-                    <p class="setup-extension__hint">
-                      Paste a few. Undertone learns the pattern.
-                    </p>
                   </div>
                 </div>
               </div>
             </article>
 
-            <div class="setup-divider" aria-hidden="true">
-              <span>or</span>
-            </div>
-
             <article class="setup-mode">
               <div class="setup-mode__copy">
-                <h3>Automatically, after signup</h3>
-                <p>
-                  Connect X in your dashboard, pull your latest replies, export
-                  the JSON, and drop it into extension settings.
-                </p>
+                <span class="setup-mode__number">02</span>
+                <h3>Import from X</h3>
+                <p>Connect your account and bring your real reply history in.</p>
               </div>
 
               <div class="setup-mode__surface">
@@ -563,7 +550,7 @@
                     <span class="avatar avatar--blue">KM</span>
                     <span class="setup-dashboard__identity">
                       <strong>@kaimerce</strong>
-                      <small>X connected · 5 latest replies</small>
+                      <small>X connected · latest replies</small>
                     </span>
                     <img src="assets/x-logo.png" alt="" />
                   </div>
@@ -581,18 +568,10 @@
                       <p>6k likes and I still don’t know what they actually built</p>
                       <small>5d</small>
                     </li>
-                    <li>
-                      <p>post the demo then, not the thread about the demo</p>
-                      <small>6d</small>
-                    </li>
-                    <li>
-                      <p>shipped it in a day then spent three hours on the tweet. every time</p>
-                      <small>1w</small>
-                    </li>
                   </ul>
 
                   <div class="setup-dashboard__export">
-                    <span class="setup-dashboard__cta">Export JSON</span>
+                    <span class="setup-dashboard__cta">Import replies</span>
                   </div>
                 </div>
               </div>
@@ -601,38 +580,18 @@
         </div>
       </section>
 
-      <section class="platforms section">
-        <div class="shell">
-          <div class="section-heading reveal">
-            <h2>Built for X and Reddit.</h2>
-          </div>
-
-          <div class="platform-grid">
-            <article class="platform-card reveal">
-              <div class="platform-card__top">
-                <span class="platform-card__icon">
-                  <img src="assets/x-logo.png" alt="X" />
-                </span>
-              </div>
-              <h3>Generate X replies in seconds.</h3>
-              <p>
-                Choose a tone, generate three drafts, and inject your favorite
-                directly into the X reply composer.
-              </p>
-            </article>
-            <article class="platform-card platform-card--reddit reveal">
-              <div class="platform-card__top">
-                <span class="platform-card__icon">
-                  <img src="assets/reddit-logo.png" alt="Reddit" />
-                </span>
-              </div>
-              <h3>Generate Reddit comments with context.</h3>
-              <p>
-                Undertone uses the post title, body, author, and subreddit to
-                generate comments that fit the discussion.
-              </p>
-            </article>
-          </div>
+      <section class="platform-ribbon reveal" aria-label="Supported platforms">
+        <div class="shell platform-ribbon__inner">
+          <p>Built for where conversations happen</p>
+          <span class="platform-ribbon__divider" aria-hidden="true"></span>
+          <span class="platform-ribbon__item">
+            <img src="assets/x-logo.png" alt="" />
+            X
+          </span>
+          <span class="platform-ribbon__item platform-ribbon__item--reddit">
+            <img src="assets/reddit-logo.png" alt="" />
+            Reddit
+          </span>
         </div>
       </section>
 
