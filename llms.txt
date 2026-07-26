@@ -1,0 +1,20 @@
+# Undertone
+
+> Undertone is an AI Chrome extension for writing context-aware, voice-matched replies on X and Reddit.
+
+## What it does
+
+- Reads an individual X or Reddit post and its available context before generating a reply.
+- Explains how the post lands, including its intent, implied meaning, emotional tone, and confidence.
+- Generates three distinct reply options in a chosen tone: Natural, Analytical, Supportive, Creative, or Funny.
+- Lets users keep a specific opening or point of view in every generated reply.
+- Learns a user's phrasing, humor, interests, and perspective from real post-and-reply examples stored in the browser.
+- Injects a chosen draft into the X or Reddit reply composer. Undertone never posts automatically.
+
+## AI options
+
+Undertone supports its automatic AI generation service and optional user-provided Groq, Gemini, OpenAI, or Anthropic API credentials.
+
+## Primary page
+
+- [Undertone home](https://tryundertone.com/): Product overview, interactive demo, feature details, supported platforms, and waitlist.
